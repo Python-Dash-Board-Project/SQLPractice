@@ -1,0 +1,6 @@
+SELECT CustomerName, City FROM Customers;
+
+SELECT column1, column2
+From table_name;
+
+SELECT * FROM Customers;
